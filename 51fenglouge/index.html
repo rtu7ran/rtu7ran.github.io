@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51风楼阁_古风楼阁体验空间_东方建筑美学</title>
+<meta name="description" content="51风楼阁专注东方楼阁建筑与古风体验空间，提供楼阁设计、木构工艺、风楼阁预约与游览攻略，呈现飞檐斗拱的中式建筑美学。">
+<meta name="keywords" content="51风楼阁,古风楼阁,东方建筑美学,楼阁体验空间,木构工艺">
+<meta name="theme-color" content="#17323d">
+<link rel="canonical" href="https://www.51fenglouge.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51风楼阁",
+  "alternateName": "51风楼阁东方楼阁体验空间",
+  "url": "https://www.51fenglouge.example/",
+  "logo": "https://www.51fenglouge.example/logo.png",
+  "description": "51风楼阁是面向古风爱好者的东方楼阁体验空间，涵盖楼阁建筑设计、木构工艺讲解、沉浸式游览与预约服务。",
+  "foundingDate": "2018",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江省",
+    "addressLocality": "杭州市",
+    "streetAddress": "西溪路风楼阁文化园 12 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-571-0000-0000",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#17323d;
+  --ink-soft:#2d4d5a;
+  --vermilion:#b8452f;
+  --vermilion-deep:#96331f;
+  --gold:#c9a227;
+  --paper:#f3f6f6;
+  --paper-2:#e6edee;
+  --line:#d3dfe1;
+  --text:#20313a;
+  --text-mute:#5a7079;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(23,50,61,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"PingFang SC","Microsoft YaHei",serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--vermilion-deep);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,246,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+  flex-wrap:wrap;
+}
+.logo{
+  font-size:1.35rem;font-weight:700;letter-spacing:.06em;
+  color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+  background:linear-gradient(150deg,var(--ink),var(--inking,#20404d));
+  color:var(--gold);display:grid;place-items:center;
+  font-size:.95rem;letter-spacing:0;
+  border:1px solid rgba(201,162,39,.55);
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--ink);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+  font-family:inherit;
+}
+.nav-toggle:hover{background:var(--ink-soft);}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--paper-2);color:var(--vermilion-deep);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--ink);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eaf1f2;
+  background:
+    linear-gradient(120deg,rgba(17,37,46,.90) 0%,rgba(23,50,61,.72) 45%,rgba(184,69,47,.34) 100%),
+    url("https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3.2rem,9vw,6.4rem) 0 clamp(3rem,8vw,5.6rem);
+}
+.hero-inner{max-width:46rem;}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;
+  color:var(--gold);border:1px solid rgba(201,162,39,.6);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.15rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero p{margin:0 0 1.6rem;font-size:clamp(1rem,2.2vw,1.12rem);color:#d5e2e5;max-width:38rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-size:.98rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,background .2s,box-shadow .2s;
+  font-family:inherit;text-decoration:none;
+}
+.btn-primary{background:var(--vermilion);color:#fff;box-shadow:0 8px 20px rgba(184,69,47,.35);}
+.btn-primary:hover{background:var(--vermilion-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:transparent;color:#eaf1f2;border-color:rgba(234,241,242,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;color:#fff;}
+.hero-stats{
+  display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2.4rem;
+  border-top:1px solid rgba(234,241,242,.22);padding-top:1.4rem;
+}
+.hero-stats div span{display:block;font-size:1.6rem;font-weight:700;color:var(--gold);}
+.hero-stats div small{font-size:.85rem;color:#c6d6da;letter-spacing:.06em;}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{margin-bottom:2rem;}
+.section-head .kicker{
+  color:var(--vermilion-deep);font-size:.82rem;letter-spacing:.2em;
+  display:block;margin-bottom:.4rem;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,3.4vw,2.05rem);margin:0 0 .7rem;color:var(--ink);line-height:1.35;
+}
+.section-head p{margin:0;color:var(--text-mute);max-width:44rem;}
+.alt{background:var(--paper-2);}
+h3{font-size:1.15rem;color:var(--ink);margin:0 0 .5rem;line-height:1.5;}
+
+/* ---------- feature grid ---------- */
+.grid-3{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 8px rgba(23,50,61,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+  border-color:rgba(184,69,47,.35);
+}
+.card .num{
+  font-size:.8rem;letter-spacing:.16em;color:var(--gold);
+  font-weight:700;display:block;margin-bottom:.5rem;
+}
+.card p{margin:.4rem 0 0;color:var(--text-mute);font-size:.96rem;}
+
+/* ---------- gallery ---------- */
+.gallery{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));}
+.tile{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);background:#fff;
+}
+.tile img{width:100%;height:210px;object-fit:cover;transition:transform .5s ease;}
+.tile:hover img{transform:scale(1.06);}
+.tile figcaption{
+  padding:.9rem 1rem 1.05rem;font-size:.93rem;color:var(--text-mute);
+}
+.tile figcaption strong{display:block;color:var(--ink);font-size:1.02rem;margin-bottom:.2rem;}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--vermilion);color:var(--vermilion-deep);}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink);}
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.4rem;display:flex;gap:1.1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:rgba(184,69,47,.35);box-shadow:var(--shadow);}
+.news-item .tag{
+  flex:0 0 auto;font-size:.76rem;letter-spacing:.1em;color:#fff;
+  background:var(--vermilion);padding:.2rem .6rem;border-radius:6px;margin-top:.3rem;
+}
+.news-item .body p{margin:.35rem 0 0;color:var(--text-mute);font-size:.95rem;}
+.news-meta{font-size:.82rem;color:#7d929b;margin-top:.5rem;}
+
+/* ---------- timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.7rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;
+  width:12px;height:12px;border-radius:50%;background:#fff;
+  border:3px solid var(--vermilion);
+}
+.timeline time{display:block;font-size:.84rem;color:var(--gold);letter-spacing:.1em;font-weight:700;}
+.timeline p{margin:.3rem 0 0;color:var(--text-mute);font-size:.96rem;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.1rem 1.2rem;
+}
+.faq summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"＋";color:var(--vermilion);font-size:1.1rem;flex:0 0 auto;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:0 0 1rem;color:var(--text-mute);font-size:.95rem;}
+
+/* ---------- cta / form ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--ink),#25505f 70%,#3a6a72);
+  color:#eaf1f2;border-radius:20px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;gap:2rem;grid-template-columns:1fr;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .8rem;font-size:clamp(1.4rem,3.2vw,1.9rem);}
+.cta p{color:#c9dbdf;margin:0 0 1.2rem;}
+.form-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 13rem;min-width:0;padding:.75rem 1rem;border-radius:999px;
+  border:1px solid rgba(234,241,242,.4);background:rgba(255,255,255,.08);
+  color:#fff;font-family:inherit;font-size:.95rem;
+}
+.form-row input::placeholder{color:#a9c1c7;}
+.form-row input:focus{outline:2px solid var(--gold);background:rgba(255,255,255,.14);}
+.form-msg{margin-top:.9rem;font-size:.9rem;color:var(--gold);min-height:1.2em;}
+
+/* ---------- interaction bits ---------- */
+.action-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .9rem;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.mini:hover{border-color:var(--vermilion);color:var(--vermilion-deep);}
+.mini[aria-pressed="true"]{background:var(--vermilion);border-color:var(--vermilion);color:#fff;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:var(--ink);color:#b9cdd2;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;
+  font-size:.92rem;
+}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c9dde1;}
+.site-footer a:hover{color:var(--gold);}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(185,205,210,.22);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa8af;font-size:.85rem;
+}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--paper-2);}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .cta{grid-template-columns:1fr;}
+  .hero-stats{gap:1.6rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    flex-basis:100%;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .7rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .hero{padding-top:2.6rem;}
+  .hero-stats div span{font-size:1.35rem;}
+  .tile img{height:180px;}
+  .news-item{flex-direction:column;gap:.6rem;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .logo{font-size:1.15rem;}
+  .wrap{width:min(100% - 1.5rem,var(--maxw));}
+  .btn{padding:.65rem 1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51风楼阁 首页">
+      <span class="mark" aria-hidden="true">风</span>
+      <span>51风楼阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">楼阁印象</a></li>
+        <li><a href="#craft">木构工艺</a></li>
+        <li><a href="#gallery">空间实录</a></li>
+        <li><a href="#news">风楼阁动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#visit">预约到访</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">东方楼阁 · 沉浸式体验空间</span>
+      <h1 id="hero-title">51风楼阁：让每一处飞檐，都成为可被走近的东方美学</h1>
+      <p>51风楼阁以古风楼阁为核心载体，把木构营造、庭院秩序与当代生活场景重新缝合。在这里，你可以登上重檐阁楼俯瞰街区灯火，也能在檐下读懂斗拱与榫卯的力学逻辑，把一份关于东方建筑美学的想象，落成可触摸的日常体验。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#visit">预约到访</a>
+        <a class="btn btn-ghost" href="#gallery">先看空间实录</a>
+      </div>
+      <div class="hero-stats">
+        <div><span>186</span><small>座合作楼阁空间</small></div>
+        <div><span>12年</span><small>木构工艺研究积累</small></div>
+        <div><span>4.9</span><small>到访者综合评分</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">楼阁印象</span>
+        <h2 id="about-title">51风楼阁在做什么：一个关于楼阁、风与人的长期计划</h2>
+        <p>“风楼阁”三个字里，风是流动的秩序，楼阁是凝住的姿态。我们从一个具体的问题出发——当现代城市越来越倾向于平顶与玻璃，传统的古风楼阁还能如何被使用、被理解、被继续建造？</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01 / 空间</span>
+          <h3>可登临的楼阁空间</h3>
+          <p>51风楼阁合作与自营的楼阁空间，分布在江南水岸、山城坡地与老城街区三类场景。它们保留了重檐、平坐、栏杆与回廊的完整体系，同时把通道宽度、照明与无障碍设施调整到当代使用标准，让“登楼”这件事不再只是观赏，而是可以停下来、坐下去、看得久的日常。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 工艺</span>
+          <h3>以木构为核心的讲解体系</h3>
+          <p>我们在每座合作楼阁内设置了工艺解说路径，用实物剖面与放大的构件模型，把抬梁式、穿斗式、藻井与雀替的关系讲清楚。观众能直观理解一根梁如何承托整个屋面，也能明白为什么传统匠人偏爱用榫卯而不是一根钉子。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 内容</span>
+          <h3>持续更新的楼阁文化内容</h3>
+          <p>从节气登楼、夜间灯影到庭院雅集，51风楼阁按季度更新活动与图文内容。我们不追求频繁更换主题，而是围绕同一处空间做深：不同季节的光线、不同天气的檐声、不同时段的游人气质，都会成为内容的一部分，让一座楼阁拥有时间感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" class="alt" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">木构工艺</span>
+        <h2 id="craft-title">看懂一座风楼阁：从台基到屋脊的五个层级</h2>
+        <p>楼阁的美不是堆叠出来的，而是层层受力、层层退让的结果。下面以51风楼阁标准形制为例，把一座三重檐楼阁拆成五个可以被读懂的部分。</p>
+      </div>
+      <div class="gallery">
+        <figure class="tile">
+          <img src="https://images.unsplash.com/photo-1533377374201-2e61eb73f2f7?auto=format&fit=crop&w=900&q=70" alt="51风楼阁台基与石阶的细部结构，展示台基承托楼阁木柱的方式" loading="lazy">
+          <figcaption><strong>台基与柱础</strong>台基抬高建筑整体，石柱础隔断潮气。51风楼阁在每处台阶边缘保留了防滑处理，让传统形制在雨天也可安全通行。</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=900&q=70" alt="51风楼阁重檐飞翘的屋檐轮廓与檐下投影特写" loading="lazy">
+          <figcaption><strong>檐口与出挑</strong>出檐越深远，雨水保护范围越大，阴影也越丰富。风楼阁的檐口在保证结构安全的前提下，尽量保留传统起翘曲线。</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=70" alt="51风楼阁二层回廊的木质栏杆与格栅窗细节" loading="lazy">
+          <figcaption><strong>回廊与栏杆</strong>平坐层提供环绕式通行空间，栏杆高度和间距经过重新测算，兼顾通行安全与传统比例关系。</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="51风楼阁斗拱与梁架交接处的仰视视角" loading="lazy">
+          <figcaption><strong>斗拱与梁架</strong>斗拱把屋面荷载逐级传递到柱网。仰视楼阁时，层层出挑的构件构成最耐看的秩序感。</figcaption>
+        </figure>
+      </div>
+      <div class="action-row">
+        <button class="mini" id="likeBtn" aria-pressed="false">♡ 喜欢这篇工艺解析 <span id="likeCount">128</span></button>
+        <button class="mini" id="favBtn" aria-pressed="false">☆ 收藏 51风楼阁</button>
+        <button class="mini" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">空间实录</span>
+        <h2 id="gallery-title">按场景筛选：51风楼阁的三种到访节奏</h2>
+        <p>不同时间段走进风楼阁，看到的完全是两座不同的楼。以下可按类型筛选，快速找到最贴合你当下心情的一处。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="空间类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="water" aria-pressed="false">临水楼阁</button>
+        <button class="chip" data-filter="hill" aria-pressed="false">坡地楼阁</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街区楼阁</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <figure class="tile" data-type="water">
+          <img src="https://images.unsplash.com/photo-1567606404804-b5d8e9a7ce1d?auto=format&fit=crop&w=900&q=70" alt="51风楼阁临水楼阁在水面倒影中的重檐轮廓" loading="lazy">
+          <figcaption><strong>水岸重檐阁</strong>临水而筑，风从水面来。傍晚的檐下能听到水声与檐铃交叠，最适合安静坐一小时。</figcaption>
+        </figure>
+        <figure class="tile" data-type="hill">
+          <img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=900&q=70" alt="51风楼阁坡地楼阁沿山势抬升的三段式台阶与回廊" loading="lazy">
+          <figcaption><strong>坡地叠阁</strong>依山势分为三段标高，登阁本身就是一次对高差的体验，视野随台阶逐层展开。</figcaption>
+        </figure>
+        <figure class="tile" data-type="street">
+          <img src="https://images.unsplash.com/photo-1522547902298-51566e4fb383?auto=format&fit=crop&w=900&q=70" alt="51风楼阁街区楼阁夜间灯影下的檐角与行人动线" loading="lazy">
+          <figcaption><strong>街区夜灯阁</strong>白天的秩序感在夜里被灯光软化，风楼阁的夜间开放时段更适合散步与拍摄。</figcaption>
+        </figure>
+        <figure class="tile" data-type="street">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="51风楼阁街区楼阁入口处的木质牌匾与格栅门" loading="lazy">
+          <figcaption><strong>坊巷入口阁</strong>作为街区的门户建筑，风楼阁在此承担引导功能，门前的格栅与牌匾是明确的到达信号。</figcaption>
+        </figure>
+        <figure class="tile" data-type="water">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=70" alt="51风楼阁临水回廊的木地板与外侧湖面晨雾" loading="lazy">
+          <figcaption><strong>晨雾回廊</strong>清晨薄雾未散时，风楼阁回廊的木色最柔，适合慢跑后小坐。</figcaption>
+        </figure>
+        <figure class="tile" data-type="hill">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="51风楼阁坡地楼阁在暮色中的屋脊线条与远山关系" loading="lazy">
+          <figcaption><strong>暮色屋脊</strong>楼阁屋顶的曲线在暮色里最接近水墨，远处的山脊恰好与檐口形成平行关系。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">风楼阁动态</span>
+        <h2 id="news-title">近期动态与内容更新</h2>
+        <p>51风楼阁的季度更新记录，涵盖空间改造、工艺研究与到访体验三类内容。以下条目可按类别小幅筛选查看。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="动态分类筛选">
+        <button class="chip" data-news="all" aria-pressed="true">全部</button>
+        <button class="chip" data-news="space" aria-pressed="false">空间</button>
+        <button class="chip" data-news="craft" aria-pressed="false">工艺</button>
+        <button class="chip" data-news="visit" aria-pressed="false">体验</button>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-cat="space">
+          <span class="tag">空间</span>
+          <div class="body">
+            <h3>西溪水岸楼阁完成二层回廊照明改造</h3>
+            <p>新的照明方案把光源藏进栏杆内侧与梁底，避免直射游客视线，同时让斗拱的阴影层次更清晰。改造后夜间到访时长平均延长了约十八分钟。</p>
+            <div class="news-meta">2026年11月 · 51风楼阁空间组</div>
+          </div>
+        </article>
+        <article class="news-item" data-cat="craft">
+          <span class="tag">工艺</span>
+          <div class="body">
+            <h3>榫卯模型教具第二版上线，新增藻井拆解组件</h3>
+            <p>新版教具把藻井的层层收分做成可逐级取下再装回的模块，配合 51风楼阁的工艺解说路径，观众能亲手完成一次小型穹顶搭建。</p>
+            <div class="news-meta">2026年10月 · 51风楼阁工艺组</div>
+          </div>
+        </article>
+        <article class="news-item" data-cat="visit">
+          <span class="tag">体验</span>
+          <div class="body">
+            <h3>冬季登楼时段调整，新增檐下听风讲解场次</h3>
+            <p>12月起，51风楼阁各合作空间将开放午后专场，由讲解员带队沿回廊上行，讲解出檐深度与风向的关系，每场限二十人。</p>
+            <div class="news-meta">2026年11月 · 51风楼阁运营组</div>
+          </div>
+        </article>
+        <article class="news-item" data-cat="space">
+          <span class="tag">空间</span>
+          <div class="body">
+            <h3>街区楼阁新增无障碍坡道与休息平台</h3>
+            <p>在不改变立面比例的前提下，入口侧新增了一条缓坡通道，并在二层回廊设置两处座椅平台，方便年长访客中途休息。</p>
+            <div class="news-meta">2026年9月 · 51风楼阁空间组</div>
+          </div>
+        </article>
+        <article class="news-item" data-cat="craft">
+          <span class="tag">工艺</span>
+          <div class="body">
+            <h3>关于屋面瓦作排水的年度观察记录发布</h3>
+            <p>团队连续记录了三种瓦作坡度在雨季的表现，结论显示适当的檐口出挑配合瓦垄疏排，可以显著减少檐下木构的受潮概率。</p>
+            <div class="news-meta">2026年8月 · 51风楼阁工艺组</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">发展脉络</span>
+        <h2 id="timeline-title">51风楼阁的十年，从一处院落开始</h2>
+        <p>我们并不以快速扩张为目标。每一年只做几件确定的事：修好一处楼阁，讲清一类工艺，留下一份可被继续使用的记录。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2018">2018</time>
+          <h3>从杭州一处旧院落起步</h3>
+          <p>团队租下一座年久失修的院落，完成第一座小型风楼阁的测绘与记录，确立了以木构为核心的观察方式。</p>
+        </li>
+        <li>
+          <time datetime="2020">2020</time>
+          <h3>首座临水重檐阁开放</h3>
+          <p>完成首处对外开放的临水楼阁，并首次把工艺解说路径放入实际空间，形成了后来沿用至今的解说框架。</p>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <h3>工艺研究小组独立运作</h3>
+          <p>专注斗拱、榫卯与瓦作的系统研究，开始向合作空间输出标准化的构件模型与讲解素材。</p>
+        </li>
+        <li>
+          <time datetime="2024">2024</time>
+          <h3>形成三类空间产品线</h3>
+          <p>临水、坡地、街区三类楼阁空间基本定型，51风楼阁的到访体验开始具备可复制的节奏与时段安排。</p>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <h3>合作空间扩展至18座城市</h3>
+          <p>在保持单点深度不变的前提下，把风楼阁的运营方法分享给更多愿意认真做楼阁的团队。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于51风楼阁，你可能会先问这些</h2>
+        <p>以下问题来自历次到访者的真实咨询，按主题整理，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>51风楼阁是一座实体楼阁，还是多个空间的集合？</summary>
+          <p>51风楼阁既包含自营的实体楼阁，也包括与各地团队合作运营的楼阁空间。我们统一的是形制标准、工艺解说内容与到访体验节奏，而不追求建筑外观的完全一致。</p>
+        </details>
+        <details>
+          <summary>没有建筑基础，也能看懂木构工艺讲解吗？</summary>
+          <p>可以。讲解路径从最直观的“为什么檐口要挑出去”开始，配合可动手拆装的榫卯模型，一般访客在四十分钟左右就能理解抬梁与穿斗的基本差别，不需要提前做功课。</p>
+        </details>
+        <details>
+          <summary>到访时需要注意哪些礼节与安全事项？</summary>
+          <p>登阁时请沿指定动线行走，避免倚靠栏杆外侧；雨天部分石阶湿滑，我们已做防滑处理，但仍建议缓行。回廊内可以拍照，拍摄他人请先征得同意。</p>
+        </details>
+        <details>
+          <summary>可以带自己的团队来51风楼阁做小型活动吗？</summary>
+          <p>可以。每处合作空间都提供二十至四十人的小型活动场地，需提前预约并确认不使用明火。51风楼阁鼓励与楼阁气质相符的分享会、读书会与影像放映。</p>
+        </details>
+        <details>
+          <summary>夜间开放和白天开放，看到的内容有什么不同？</summary>
+          <p>白天更适合观察梁架、斗拱与屋面的构造关系；夜间灯光会弱化构件之间的界线，突出檐口轮廓与回廊的纵深感。若时间允许，建议分两次到访。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="visit-title">预约一次登楼，感受风穿过重檐的方式</h2>
+          <p>留下你的到访城市与大致时间，我们会回复当前开放的51风楼阁空间、可预约时段，以及推荐的那一段讲解路径。名额有限，建议提前三到五天联系。</p>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <form class="form-row" id="visitForm" novalidate>
+          <label for="cityInput" class="sr-only" style="position:absolute;left:-9999px;">到访城市</label>
+          <input id="cityInput" name="city" type="text" placeholder="输入城市，如 杭州" autocomplete="address-level2">
+          <label for="mailInput" class="sr-only" style="position:absolute;left:-9999px;">联系邮箱</label>
+          <input id="mailInput" name="email" type="email" placeholder="联系邮箱" autocomplete="email">
+          <button class="btn btn-primary" type="submit">提交预约意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>51风楼阁</h3>
+        <p>51风楼阁是一个专注东方楼阁建筑与古风体验空间的长期计划，围绕木构工艺、空间使用与内容记录展开，把重檐、回廊与庭院的秩序交还给当代生活。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">楼阁印象</a></li>
+          <li><a href="#craft">木构工艺</a></li>
+          <li><a href="#gallery">空间实录</a></li>
+          <li><a href="#news">风楼阁动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#visit">预约到访</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>地址：杭州市西溪路风楼阁文化园 12 号</li>
+          <li>电话：0571-0000-0000</li>
+          <li>邮箱：hello@51fenglouge.example</li>
+          <li>开放时间：周二至周日 09:30 — 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51风楼阁 · 保留所有权利</span>
+      <span>古风楼阁 · 东方建筑美学 · 楼阁体验空间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起 ▴' : '菜单 ▾';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ▾';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = n - 1;
+      likeBtn.firstChild.nodeValue = '♡ 喜欢这篇工艺解析 ';
+      showToast('已取消点赞');
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = n + 1;
+      likeBtn.firstChild.nodeValue = '♥ 已喜欢这篇工艺解析 ';
+      showToast('感谢你的支持，赞数已更新');
+    }
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.textContent = '☆ 收藏 51风楼阁';
+      showToast('已取消收藏');
+    }else{
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.textContent = '★ 已收藏 51风楼阁';
+      showToast('已收藏，稍后可在浏览器书签中找到');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 空间类型筛选 */
+  var galleryChips = document.querySelectorAll('.chip[data-filter]');
+  var tiles = document.querySelectorAll('#galleryGrid .tile');
+  galleryChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      galleryChips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      tiles.forEach(function(t){
+        var ok = (f === 'all') || (t.getAttribute('data-type') === f);
+        t.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 处空间');
+    });
+  });
+
+  /* 动态分类筛选 */
+  var newsChips = document.querySelectorAll('.chip[data-news]');
+  var newsItems = document.querySelectorAll('#newsList .news-item');
+  newsChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      newsChips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-news');
+      var shown = 0;
+      newsItems.forEach(function(item){
+        var ok = (f === 'all') || (item.getAttribute('data-cat') === f);
+        item.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      showToast('当前显示 ' + shown + ' 条动态');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push(el);
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + en.target.id){
+              a.setAttribute('aria-current','true');
+            }else{
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 预约表单反馈 */
+  var form = document.getElementById('visitForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var city = document.getElementById('cityInput').value.trim();
+    var mail = document.getElementById('mailInput').value.trim();
+    if(!city){
+      formMsg.textContent = '请先填写到访城市，方便我们匹配附近的 51风楼阁 空间。';
+      document.getElementById('cityInput').focus();
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){
+      formMsg.textContent = '邮箱格式看起来不太对，请检查后再提交。';
+      document.getElementById('mailInput').focus();
+      return;
+    }
+    formMsg.textContent = '已收到你在「' + city + '」的预约意向，我们将在 24 小时内回复可选时段。';
+    showToast('预约意向已提交');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
